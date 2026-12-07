@@ -20,7 +20,7 @@ if (ua.includes("Locket")) {
     // ============================================================
     // 1. CẤU HÌNH GOLD, FEATURE GATES & POPUP BÙI HẢI
     // ============================================================
-    var popupImage = "https://ibb.co/xW147ny";
+    var popupImage = "https://i.ibb.co/QvftQJWh/haidepzai.jpg";
 
     Object.assign(obj.entries, {
         gold_member: "true",
@@ -335,8 +335,8 @@ if (ua.includes("Locket")) {
         widget_last_sent_indicator: "false",
         widget_sync_token_reload_mode: "clearTokenNever",
         widget_frame_event: JSON.stringify({
-            uid: "Bh_Gold_V3",
-            url: "https://i.ibb.co/fdW3yR2Q/anhwiggett.png",
+            uid: "Bh_Gold_V4",
+            url: "https://ibb.co/xW147ny",
             use_local_time_zone: true,
             placement: "above",
             start_at: "2020-01-01T00:00:00",
