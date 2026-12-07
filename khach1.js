@@ -336,7 +336,7 @@ if (ua.includes("Locket")) {
         widget_sync_token_reload_mode: "clearTokenNever",
         widget_frame_event: JSON.stringify({
             uid: "Bh_Gold_V4",
-            url: "https://ibb.co/xW147ny",
+            url: "https://i.ibb.co/qKNZrHz/21c1e6b5-13f5-407b-a05b-410333760a05-Photoroom.png",
             use_local_time_zone: true,
             placement: "above",
             start_at: "2020-01-01T00:00:00",
