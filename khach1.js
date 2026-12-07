@@ -20,7 +20,7 @@ if (ua.includes("Locket")) {
     // ============================================================
     // 1. CẤU HÌNH GOLD, FEATURE GATES & POPUP BÙI HẢI
     // ============================================================
-    var popupImage = "https://i.ibb.co/QvftQJWh/haidepzai.jpg";
+    var popupImage = "https://ibb.co/xW147ny";
 
     Object.assign(obj.entries, {
         gold_member: "true",
